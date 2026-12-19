@@ -13,8 +13,9 @@
 ### Git a GitHub
 > 🚀 Jak na to: [návod krok za krokem](00-navod-github.md)
 
-- [x] Mám účet na GitHubu
-- [ ] Mám svůj repozitář a umím do něj commitnout a pushnout
+- [ ] Mám účet na GitHubu
+- [ ] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
+- [ ] Umím do něj commitnout a pushnout
 - [ ] Mám zapnuté GitHub Pages a web se mi zobrazuje online
 - [ ] Mám alespoň **5 commitů** se srozumitelnou zprávou
 
@@ -128,11 +129,7 @@ Stránku jde rozdělit na části i tagy, které popisují, **co** daná část 
 - [ ] Web běží na GitHub Pages
 - [ ] Poslední commit je označený tagem `v1`
 
-Jak vytvořit tag ve VS Code najdeš v [návodu](00-navod-github.md#️-označení-verze-tagem-konec-milníku). V Git Bash:
-```bash
-git tag v1
-git push origin v1
-```
+Jak vytvořit tag ve VS Code najdeš v [návodu](00-navod-github.md#️-označení-verze-tagem-konec-milníku).
 
 ---
 

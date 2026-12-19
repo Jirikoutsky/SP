@@ -71,6 +71,7 @@ Každé zadání obsahuje **checklist**. Hotové body si odškrtávej přímo v 
 - E-mail na webu klidně vymyšlený (`info@mojekavarna.cz`).
 
 ### Soubory
+- Repozitář na GitHubu se musí jmenovat přesně **`muj-web`**.
 - Hlavní stránka se musí jmenovat `index.html`.
 - Názvy souborů **bez diakritiky a mezer**: `o-nas.html`, ne `O nás.html`.
 - Obrázky **maximálně 5 MB**, video a audio **maximálně 25 MB** na soubor.
@@ -87,7 +88,7 @@ Každé zadání obsahuje **checklist**. Hotové body si odškrtávej přímo v 
    - ✅ `Přidána tabulka s menu`
    - ✅ `Opravena navigace na stránce kontakt`
    - ❌ `update`, `asdf`, `hotovo`
-4. Na konci milníku označ verzi tagem (`v1`, `v2`…). Postup je vždy v zadání milníku.
+4. Na konci milníku označ verzi tagem (`v1`, `v2`…). Postup najdeš v [návodu](00-navod-github.md#️-označení-verze-tagem-konec-milníku).
 5. Pushni změny na GitHub. Tvůj web pak běží na GitHub Pages.
 
 ---
